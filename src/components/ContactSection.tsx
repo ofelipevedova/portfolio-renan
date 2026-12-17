@@ -54,10 +54,6 @@ export function ContactSection() {
   const { copied: toastVisible, copy: handleCopyEmail } = useCopyToClipboard();
 
   const curriculumHref = publicPath(media.curriculum.pdf);
-  const curriculumFilename =
-    t.contact.curriculumLabel === "Resume"
-      ? "Renan F. Vedova - Resume.pdf"
-      : "Renan F. Vedova - Currículo.pdf";
 
   return (
     <section id="contato" className="page-shell pt-14 md:pt-6">
@@ -113,7 +109,8 @@ export function ContactSection() {
                 ))}
                 <a
                   href={curriculumHref}
-                  download={curriculumFilename}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center gap-2 transition hover:text-accent"
                 >
                   <span>{t.contact.curriculumLabel}</span>

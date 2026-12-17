@@ -1,7 +1,5 @@
 "use client";
 
-import Link from "next/link";
-
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export function SiteFooter() {

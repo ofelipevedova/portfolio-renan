@@ -21,8 +21,6 @@ function CaseMosaicCard({
   delay: number;
   id?: string;
 }) {
-  const displayTitle =
-    item.slug === "website-builder-macle" ? "Construtor de sites Macle" : item.title;
   const cursorRef = useRef<HTMLDivElement | null>(null);
   const frameRef = useRef<number | null>(null);
 
@@ -61,7 +59,7 @@ function CaseMosaicCard({
         id={id}
         href={`/cases/${item.slug}`}
         className="group relative block w-full max-h-[597px] overflow-hidden md:cursor-none"
-        aria-label={`Abrir case ${displayTitle}`}
+        aria-label={`Abrir case ${item.title}`}
         onPointerEnter={handlePointerMove}
         onPointerMove={handlePointerMove}
       >
@@ -87,7 +85,7 @@ function CaseMosaicCard({
           {/* Title overlay */}
           <div className="absolute inset-x-0 bottom-0 z-10 translate-y-1 bg-gradient-to-t from-black/60 to-transparent px-4 pb-4 pt-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
             <h3 className="font-display text-xl leading-none tracking-[-0.04em] text-white">
-              {displayTitle}
+              {item.title}
             </h3>
           </div>
 

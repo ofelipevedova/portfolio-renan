@@ -204,6 +204,44 @@
   animation: burst-ray-out 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+/* Keep the case pages' editorial layout while matching the new dark canvas. */
+.case-theme {
+  min-height: 100svh;
+  background: #111;
+  color: #fafafa;
+  --bg: #111;
+  --surface: #1b1b1b;
+  --surface-strong: #242424;
+  --ink: #fafafa;
+  --muted: #b8b8b8;
+  --accent: #005be5;
+  --border: rgba(255, 255, 255, .14);
+}
+
+.case-theme [class~="border-black/10"],
+.case-theme [class~="border-black/15"] {
+  border-color: rgba(255, 255, 255, .14);
+}
+
+.case-theme [class~="bg-black/10"] {
+  background-color: rgba(255, 255, 255, .08);
+}
+
+.case-theme [class~="bg-ink"] {
+  background-color: #242424;
+}
+
+.case-theme [class~="bg-white"],
+.case-theme [class~="bg-white/70"],
+.case-theme [class~="bg-white/75"],
+.case-theme [class~="bg-[#f6f7fb]"] {
+  background-color: #1b1b1b;
+}
+
+.case-theme [class~="text-white"] {
+  color: #fafafa;
+}
+
 @keyframes burst-center {
   0%   { transform: scale(1.4); opacity: 1; }
   100% { transform: scale(0);   opacity: 0; }

@@ -63,7 +63,7 @@ export const translations: Record<Language, TranslationData> = {
       greeting: "Olá, eu sou o Renan F. Vedova",
       description:
         "E sou UX/UI designer sênior com mais de 6 anos de sólida experiência, atuando em startups, consultorias e como freelancer.",
-      downloadCv: "Baixe o meu currículo",
+      downloadCv: "Ver meu currículo",
       cvFilename: "Renan F. Vedova - Currículo.pdf",
     },
     background: {
@@ -152,7 +152,7 @@ export const translations: Record<Language, TranslationData> = {
       greeting: "Hello, I'm Renan F. Vedova",
       description:
         "I'm a senior UX/UI designer with over 6 years of solid experience, working in startups, consultancies and as a freelancer.",
-      downloadCv: "Download my resume",
+      downloadCv: "View my resume",
       cvFilename: "Renan F. Vedova - Resume.pdf",
     },
     background: {

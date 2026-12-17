@@ -17,13 +17,6 @@ export const homeCarouselItems: CarouselItem[] = [
     className: "w-[20rem] sm:w-[24rem] aspect-[16/10]",
   },
   {
-    src: media.cases.shared.macleBuilderShowcase,
-    alt: "Construtor de sites Macle em notebook",
-    label: "Macle",
-    caption: "Construtor de sites com montagem modular.",
-    className: "w-[22rem] sm:w-[28rem] aspect-[16/10] mt-8",
-  },
-  {
     src: media.cases.shared.documentValidationScreen,
     alt: "Portal validador de documentos",
     label: "Validação",

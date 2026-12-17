@@ -28,7 +28,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const saved = localStorage.getItem("portfolio-lang");
     if (saved === "pt" || saved === "en") {
-      setLanguageState(saved);
+      const timer = window.setTimeout(() => setLanguageState(saved), 0);
+      return () => window.clearTimeout(timer);
     }
   }, []);
 

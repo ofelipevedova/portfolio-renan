@@ -265,7 +265,8 @@ export function HomePageContent() {
 
             <Link
               href={media.curriculum.pdf}
-              download={t.hero.cvFilename}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group mt-10 inline-flex items-center gap-3 text-lg font-medium tracking-[-0.03em] text-ink transition hover:text-accent md:absolute md:bottom-0 md:right-0 md:mt-0"
             >
               <span>{t.hero.downloadCv}</span>

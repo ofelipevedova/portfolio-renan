@@ -3,5 +3,5 @@ export const site = {
   title: "Renan F. Vedova - Portfólio",
   description:
     "Portfólio em React com cases, carrossel em loop, imagens de capa e páginas editoriais.",
-  contactEmail: "ofelipevedova@gmail.com",
+  contactEmail: "renanvedovawork@gmail.com",
 } as const;

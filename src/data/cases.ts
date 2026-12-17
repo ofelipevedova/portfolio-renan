@@ -46,77 +46,6 @@ export type PortfolioCase = {
 const casesData: PortfolioCase[] = [
 
   {
-    slug: "website-builder-macle",
-    title: "Macle websitebuilder",
-    category: "Produto",
-    year: "2024",
-    summary:
-      "Construtor visual para montar páginas com blocos reutilizáveis e publicar sem fricção.",
-    overview:
-      "A proposta foi simplificar a criação de sites, com um fluxo modular que reduz atrito na montagem, revisão e publicação.",
-    cover: {
-      src: media.cases.covers.construtorDeSitesMacle,
-      alt: "Capa do construtor de sites Macle",
-      objectPosition: "center center",
-    },
-    metrics: [
-      { value: "Seções", label: "montagem modular" },
-      { value: "Preview", label: "validação visual" },
-      { value: "Publish", label: "fluxo simplificado" },
-    ],
-    sections: [
-      {
-        title: "Conceito visual",
-        text:
-          "A interface privilegia blocos largos, contraste limpo e uma composição que ajuda o usuário a entender o que está sendo montado em cada etapa.",
-      },
-      {
-        title: "Fluxo de edição",
-        text:
-          "A navegação foi preparada para dar ritmo ao processo, deixando a troca de seções, ajustes de conteúdo e pré-visualização mais diretos.",
-      },
-      {
-        title: "Entrega final",
-        text:
-          "O resultado é uma base pronta para crescer, com espaço para novos tipos de bloco, versões de página e novas integrações sem refazer a estrutura.",
-      },
-    ],
-    gallery: [
-      {
-        src: media.cases.shared.macleBuilderShowcase,
-        alt: "Construtor de sites Macle em destaque",
-        caption: "Tela principal do construtor.",
-      },
-      {
-        src: media.cases.shared.documentValidationScreen,
-        alt: "Portal validador de documentos conectado ao ecossistema",
-        caption: "Integração com o fluxo de validação.",
-      },
-      {
-        src: media.hero.benedictRedgrove.architectureWhite,
-        alt: "Imagem arquitetônica de respiro",
-        caption: "Imagem de suporte para abrir a experiência.",
-      },
-    ],
-    logos: [
-      {
-        src: media.brands.dbcCompany,
-        alt: "Logo BC",
-        label: "BC",
-      },
-      {
-        src: media.brands.ghBrantech,
-        alt: "Logo GH",
-        label: "GH",
-      },
-      {
-        src: media.brands.acehub,
-        alt: "Logo azul minimalista",
-        label: "Marca azul",
-      },
-    ],
-  },
-  {
     slug: "macle-sistema-erp",
     title: "Macle ERP",
     category: "Produto",
@@ -162,11 +91,6 @@ const casesData: PortfolioCase[] = [
         src: media.cases.shared.macleLoginScreen,
         alt: "Tela de login Macle",
         caption: "Acesso ao ecossistema.",
-      },
-      {
-        src: media.cases.shared.macleBuilderShowcase,
-        alt: "Construtor de sites Macle",
-        caption: "Ferramenta complementar do ecossistema.",
       },
     ],
     logos: [
@@ -334,10 +258,9 @@ const casesData: PortfolioCase[] = [
 export const cases = casesData;
 
 const caseDisplayOrder = [
-  "portal-validador-de-documentos",
   "portal-analise-de-documentos-por-ai",
+  "portal-validador-de-documentos",
   "macle-sistema-erp",
-  "website-builder-macle",
 ] as const;
 
 const caseDisplayPriority = new Map<string, number>(

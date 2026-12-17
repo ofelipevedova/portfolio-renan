@@ -10,8 +10,6 @@ export const media = {
   },
   cases: {
     covers: {
-      construtorDeSitesMacle:
-        "/assets/cases/covers/web-builder.png",
       pegaAReceita: "/assets/cases/covers/pega-a-receita-site.png",
       macleErp: "/assets/cases/covers/erp-macle.png",
       bemsignAnaliseDocumentos:
@@ -21,7 +19,6 @@ export const media = {
       portalValidador: "/assets/cases/covers/portal-validador.png",
     },
     shared: {
-      macleBuilderShowcase: "/assets/cases/shared/macle-builder-showcase.jpg",
       documentValidationScreen:
         "/assets/cases/shared/document-validation-screen.png",
       documentListing: "/assets/cases/shared/document-listing.png",
@@ -47,16 +44,6 @@ export const media = {
         pairTwoRight: "/assets/cases/pega-a-receita/6.png",
         implementation: "/assets/cases/pega-a-receita/7.png",
         results: "/assets/cases/pega-a-receita/8.png",
-      },
-      websiteBuilderMacle: {
-        hero: "/assets/cases/website-builder-macle/01.jpg",
-        scenario: "/assets/cases/website-builder-macle/02.jpg",
-        pairOneLeft: "/assets/cases/website-builder-macle/03.png",
-        pairOneRight: "/assets/cases/website-builder-macle/04.png",
-        pairTwoLeft: "/assets/cases/website-builder-macle/5.png",
-        pairTwoRight: "/assets/cases/website-builder-macle/6.png",
-        implementation: "/assets/cases/website-builder-macle/7.png",
-        results: "/assets/cases/website-builder-macle/8.png",
       },
       portalAnaliseDocumentos: {
         hero: "/assets/cases/portal-analise-de-documentos-por-ai/case-hero-top.png",
