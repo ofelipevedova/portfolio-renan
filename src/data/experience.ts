@@ -13,7 +13,7 @@ export const experiences: Experience[] = [
     role: "Freelance Product Designer",
     period: "Ago 2026",
     description:
-      "Lidero a adaptação mobile e o handoff de um site institucional. Também conduzo o discovery e o design de dois módulos de um novo produto para o setor de cotação, além de apoiar a evolução do design system.",
+      "No time de produto, desenho fluxos e conduzo estudos para transformar jornadas complexas em experiências intuitivas. Também apoio a manutenção do design system e a integração de IA ao fluxo de entregas, além de fazer o handoff diretamente com as equipes de desenvolvimento do cliente.",
     marker: "active",
     contract: true,
   },
