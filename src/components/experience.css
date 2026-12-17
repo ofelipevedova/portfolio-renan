@@ -26,7 +26,7 @@
   position: relative;
   display: grid;
   gap: var(--timeline-gap);
-  max-width: 850px;
+  max-width: 1280px;
   margin: 0;
   padding: 0 0 0 34px;
   list-style: none;
@@ -129,7 +129,6 @@
 }
 
 .experience-description {
-  max-width: 690px;
   margin: 18px 0 0;
   color: #999;
   font-size: clamp(15px, 1.35vw, 17px);
