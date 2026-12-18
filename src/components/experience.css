@@ -9,7 +9,8 @@
 }
 
 .experience-inner {
-  width: 100%;
+  width: min(100%, 1280px);
+  margin-inline: auto;
 }
 
 .experience-section h2 {

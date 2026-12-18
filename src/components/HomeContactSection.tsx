@@ -48,14 +48,16 @@ export function HomeContactSection() {
       </section>
 
       <footer className="home-footer">
-        <p>© {new Date().getFullYear()} Renan Vedova</p>
-        <nav aria-label="Links do rodapé">
-          {footerLinks.map((link) => (
-            <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">
-              {link.label}<span aria-hidden="true">↗</span>
-            </a>
-          ))}
-        </nav>
+        <div className="home-footer-inner">
+          <p>© {new Date().getFullYear()} Renan Vedova</p>
+          <nav aria-label="Links do rodapé">
+            {footerLinks.map((link) => (
+              <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">
+                {link.label}<span aria-hidden="true">↗</span>
+              </a>
+            ))}
+          </nav>
+        </div>
       </footer>
     </>
   );

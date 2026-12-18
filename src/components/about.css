@@ -13,6 +13,7 @@
   align-items: center;
   gap: clamp(52px, 7vw, 112px);
   width: min(100%, 1150px);
+  margin-inline: auto;
 }
 
 .about-photo {

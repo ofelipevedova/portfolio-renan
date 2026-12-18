@@ -94,14 +94,21 @@
 .home-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
   min-height: 120px;
   padding: 28px var(--gutter, 5.7vw);
   background: #111;
   color: #999;
   font: 14px/1.4 var(--font-body), sans-serif;
   letter-spacing: 0;
+}
+
+.home-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(100%, 1450px);
+  margin-inline: auto;
 }
 
 .home-footer p {
@@ -156,7 +163,7 @@
   }
 
   .home-contact-meta,
-  .home-footer {
+  .home-footer-inner {
     flex-direction: column;
     align-items: flex-start;
   }
